@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 forms\\formosn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|solutionrelative:laba 15-16 forms\\formosn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6750D63D-D3C4-4395-A1CD-0E56E67C760B}|..\\laba 15-16\\Mylib\\Mylib.csproj|c:\\users\\misha\\source\\repos\\laba 15-16\\mylib\\myarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|c:\\users\\misha\\source\\repos\\laba 15-16 forms\\laba 15-16 forms\\addnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|solutionrelative:laba 15-16 forms\\addnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|c:\\users\\misha\\source\\repos\\laba 15-16 forms\\laba 15-16 forms\\formosn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|solutionrelative:laba 15-16 forms\\formosn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|c:\\users\\misha\\source\\repos\\laba 15-16 forms\\laba 15-16 forms\\addnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAC1DEE3-9A7F-4BE7-9360-A08D516C380C}|laba 15-16 Forms\\laba 15-16 Forms.csproj|solutionrelative:laba 15-16 forms\\addnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 171,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 203,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormOsn.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\FormOsn.cs",
+              "RelativeDocumentMoniker": "laba 15-16 Forms\\FormOsn.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\FormOsn.cs",
+              "RelativeToolTip": "laba 15-16 Forms\\FormOsn.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAAsCAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T01:43:02.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddNumber.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\AddNumber.cs",
+              "RelativeDocumentMoniker": "laba 15-16 Forms\\AddNumber.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\AddNumber.cs",
+              "RelativeToolTip": "laba 15-16 Forms\\AddNumber.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T08:29:02.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyArray.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\laba 15-16\\Mylib\\MyArray.cs",
+              "RelativeDocumentMoniker": "..\\laba 15-16\\Mylib\\MyArray.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\laba 15-16\\Mylib\\MyArray.cs",
+              "RelativeToolTip": "..\\laba 15-16\\Mylib\\MyArray.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wLMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T01:44:10.827Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 255,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddNumber.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\AddNumber.cs",
+              "RelativeDocumentMoniker": "laba 15-16 Forms\\AddNumber.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\AddNumber.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "laba 15-16 Forms\\AddNumber.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T08:27:28.253Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormOsn.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\FormOsn.cs",
+              "RelativeDocumentMoniker": "laba 15-16 Forms\\FormOsn.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\laba 15-16 Forms\\laba 15-16 Forms\\FormOsn.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "laba 15-16 Forms\\FormOsn.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T18:00:04.762Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

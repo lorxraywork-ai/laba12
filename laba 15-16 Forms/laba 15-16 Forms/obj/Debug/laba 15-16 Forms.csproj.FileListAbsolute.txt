@@ -1,0 +1,14 @@
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\bin\Debug\laba 15-16 Forms.exe.config
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\bin\Debug\laba 15-16 Forms.exe
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\bin\Debug\laba 15-16 Forms.pdb
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba 15-16 Forms.csproj.AssemblyReference.cache
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba_15_16_Forms.Properties.Resources.resources
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba 15-16 Forms.csproj.GenerateResource.cache
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba 15-16 Forms.csproj.CoreCompileInputs.cache
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba 15-16 Forms.exe
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba 15-16 Forms.pdb
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\bin\Debug\Mylib.dll
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\bin\Debug\Mylib.pdb
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba 15-.02A292F9.Up2Date
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba_15_16_Forms.FormOsn.resources
+C:\Users\misha\source\repos\laba 15-16 Forms\laba 15-16 Forms\obj\Debug\laba_15_16_Forms.AddNumber.resources
