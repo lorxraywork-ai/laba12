@@ -1,0 +1,12 @@
+C:\Users\misha\source\repos\work14\work14\bin\Debug\work14.exe.config
+C:\Users\misha\source\repos\work14\work14\bin\Debug\work14.exe
+C:\Users\misha\source\repos\work14\work14\bin\Debug\work14.pdb
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.csproj.AssemblyReference.cache
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.Properties.Resources.resources
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.csproj.GenerateResource.cache
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.csproj.CoreCompileInputs.cache
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.exe
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.pdb
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.graph.resources
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.Setting.resources
+C:\Users\misha\source\repos\work14\work14\obj\Debug\work14.FormOsn.resources
