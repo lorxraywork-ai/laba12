@@ -1,0 +1,10 @@
+C:\Users\misha\source\repos\laba12\laba12\bin\Debug\laba12.exe.config
+C:\Users\misha\source\repos\laba12\laba12\bin\Debug\laba12.exe
+C:\Users\misha\source\repos\laba12\laba12\bin\Debug\laba12.pdb
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.csproj.AssemblyReference.cache
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.Form_2massiv.resources
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.Properties.Resources.resources
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.csproj.GenerateResource.cache
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.csproj.CoreCompileInputs.cache
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.exe
+C:\Users\misha\source\repos\laba12\laba12\obj\Debug\laba12.pdb
